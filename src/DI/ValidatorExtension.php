@@ -74,7 +74,7 @@ final class ValidatorExtension extends CompilerExtension
 
 	private function setupMapping(ServiceDefinition $validatorBuilder): void
 	{
-		if ($this->config->mapping->attributes) {
+		if ($this->config->mapping->attributes === true) {
 			$validatorBuilder->addSetup('enableAttributeMapping');
 		}
 
